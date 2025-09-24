@@ -2,8 +2,8 @@ export const SITE = {
   website: "https://martinge17.github.io", // replace this with your deployed domain
   author: "Martín",
   profile: "https://martinge17.github.io",
-  desc: "A minimal, responsive and SEO-friendly Astro blog theme.",
-  title: "AstroPaper",
+  desc: "Exploring the world of IT, cybersecurity and reverse engineering through my personal projects",
+  title: "Spaceduck's Blog",
   ogImage: "astropaper-og.jpg",
   lightAndDarkMode: true,
   postPerIndex: 4,
@@ -12,7 +12,7 @@ export const SITE = {
   showArchives: true,
   showBackButton: true, // show back button in post detail
   editPost: {
-    enabled: true,
+    enabled: false,
     text: "Edit page",
     url: "https://github.com/satnaing/astro-paper/edit/main/",
   },
